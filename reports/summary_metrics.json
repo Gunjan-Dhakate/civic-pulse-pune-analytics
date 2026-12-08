@@ -1,0 +1,20 @@
+{
+  "total_days": 210,
+  "total_zones": 10,
+  "total_accidents": 4095,
+  "total_fatalities": 125,
+  "overall_avg_aqi": 122.13,
+  "top_risk_zone": "Katraj",
+  "top_3_zones": [
+    "Katraj",
+    "Bhosari (PCMC)",
+    "Hadapsar"
+  ],
+  "pearson_aqi_vs_accident_density_r": 0.186,
+  "pearson_p_value": 8.366e-18,
+  "spearman_pm25_vs_visibility_rho": -0.4223,
+  "high_aqi_mean_daily_accidents": 2.329,
+  "normal_aqi_mean_daily_accidents": 1.807,
+  "welch_t_stat": 6.84,
+  "welch_p_value": 1.413e-11
+}

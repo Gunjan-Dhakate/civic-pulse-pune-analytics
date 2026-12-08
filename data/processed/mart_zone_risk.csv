@@ -1,0 +1,11 @@
+zone_name,corridor_type,avg_aqi,avg_pm25,high_aqi_days,total_accidents,accidents_per_km,total_fatalities,avg_heavy_vehicle_pct,avg_visibility_km,aqi_rank,accident_density_rank,composite_risk_score
+Katraj,Highway Bottleneck + Ghat Approach,143.3,67.54,73,538,37.89,14,37.64,6.48,3,1,93.27
+Bhosari (PCMC),MIDC Industrial Belt,165.6,75.97,86,509,31.81,29,41.04,6.12,1,2,91.98
+Hadapsar,Industrial + Highway Transit,153.78,71.51,82,574,31.03,27,33.64,6.36,2,4,87.38
+Alandi Road,Peri-Urban Transit + Construction,127.31,61.63,62,420,31.11,10,27.0,6.64,4,3,79.49
+Karve Road,Dense Commuter Corridor,113.88,56.25,54,347,27.98,8,11.24,6.81,6,5,71.31
+Shivajinagar,Urban Commercial Core,118.27,58.56,60,367,23.23,12,14.05,6.76,5,6,66.36
+Hinjewadi,IT Park Expressway,111.04,55.08,51,433,22.79,10,21.73,6.84,7,7,63.6
+Yerwada,Mixed Residential + Arterial,103.99,52.28,47,337,22.77,6,17.89,6.94,8,8,61.45
+Kothrud (Paud Rd),Residential + Institutional,87.0,44.62,21,274,21.08,3,14.96,7.22,10,9,54.09
+Lohegaon,Airport + Outer Ring Growth,97.1,49.24,39,296,18.05,6,19.04,6.96,9,10,53.14

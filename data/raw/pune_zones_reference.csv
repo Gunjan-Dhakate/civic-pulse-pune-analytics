@@ -1,0 +1,11 @@
+zone_id,zone_name,corridor_type,population_density_band,road_length_km,cpcb_station_code
+1,Hadapsar,Industrial + Highway Transit,High,18.5,CPCB-PNQ-HAD
+2,Katraj,Highway Bottleneck + Ghat Approach,High,14.2,CPCB-PNQ-KAT
+3,Bhosari (PCMC),MIDC Industrial Belt,High,16.0,CPCB-PNQ-BHO
+4,Shivajinagar,Urban Commercial Core,Very High,15.8,CPCB-PNQ-SHV
+5,Alandi Road,Peri-Urban Transit + Construction,Medium-High,13.5,CPCB-PNQ-ALN
+6,Karve Road,Dense Commuter Corridor,Very High,12.4,CPCB-PNQ-KRV
+7,Hinjewadi,IT Park Expressway,High,19.0,CPCB-PNQ-HNJ
+8,Lohegaon,Airport + Outer Ring Growth,Medium,16.4,CPCB-PNQ-LOH
+9,Yerwada,Mixed Residential + Arterial,High,14.8,CPCB-PNQ-YER
+10,Kothrud (Paud Rd),Residential + Institutional,High,13.0,CPCB-PNQ-KTH
